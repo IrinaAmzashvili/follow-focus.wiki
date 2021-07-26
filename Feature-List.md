@@ -2,9 +2,9 @@ Follow Focus is an app where users can sign up for subscriptions to have access 
 
 MVPs:
 - Video Tutorials
-- Comments/ Questions
+- Comments
 - Likes
-- Tags (Categories)
+- Filter Tags
 - Search Bar
 - BONUS: Contact Us
 
@@ -23,7 +23,7 @@ MVPs:
 - Logged in super users can update their own video tutorials.
 - Logged in super users can delete their own video tutorials.
 
-## 4. Comments/ Questions
+## 4. Comments
 - Logged in users can create comments on any video tutorials available to them.
 - Logged in users can read any comments they have created on video tutorials.
 - Logged in users can update any comments they have created on video tutorials.
