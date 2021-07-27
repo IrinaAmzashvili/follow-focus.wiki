@@ -24,5 +24,5 @@
 
 <br>
 
-## [Frontend Routes](./user-facing-routes)
+## [User Facing Routes](./user-facing-routes)
 * Routes that return an HTML page that the user can interact with
